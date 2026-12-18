@@ -1,0 +1,17 @@
+{
+  "name": "prj-weekly-status-rag-reporting",
+  "displayName": "Writing Crisp Weekly RAG Status Reports for Leadership (Viết báo cáo trạng thái tuần RAG súc tích cho ban lãnh đạo)",
+  "version": "1.0.0",
+  "author": {
+    "name": "Vietnam Enterprise Community Development Co., Ltd. (VBC)",
+    "url": "https://github.com/vbc-official"
+  },
+  "repository": "https://github.com/vbc-official/prj-weekly-status-rag-reporting",
+  "homepage": "https://github.com/vbc-official",
+  "description": "Writing Crisp Weekly RAG Status Reports for Leadership | Viết báo cáo trạng thái tuần RAG súc tích cho ban lãnh đạo - Tạo báo cáo trạng thái hàng tuần chuẩn điều hành sử dụng tiêu chí",
+  "logo": "assets/icon.svg",
+  "suggestedPrompts": [
+    "Apply prj-weekly-status-rag-reporting (Viết báo cáo trạng thái tuần RAG súc tích cho ban lãnh đạo) to my current task",
+    "Validate inputs and checklist for prj-weekly-status-rag-reporting"
+  ]
+}
